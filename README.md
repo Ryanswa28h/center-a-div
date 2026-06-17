@@ -1,6 +1,6 @@
-![Div Centered](assets/thumbnail.png)
-
 # Center a Div
+
+![Div Centered](assets/thumbnail.png)
 
 > An agent skill to solve one of the hardest problems in computer science.
 
@@ -8,13 +8,11 @@ This skill works for any coding agent. It finds the best approach to center a di
 
 ## Installation
 
-Clone or symlink into your OpenCode skills directory:
+Clone or symlink into your skills directory:
 
 ```bash
 git clone https://github.com/Ryanswa28h/center-a-div ~/.agents/skills
 ```
-
-Then reference it from `opencode.json` or load it via the `skill` tool.
 
 ## Contents
 
@@ -29,19 +27,11 @@ Then reference it from `opencode.json` or load it via the `skill` tool.
 
 ## Usage
 
-```bash
-opencode
 > center this div
-# loads the skill automatically
-```
 
 Or manually:
 
-```bash
-opencode
-> /skill center-a-div
-> my div isn't centered vertically but it is horizontally
-```
+> center this div using the center-a-div skill
 
 ## 12 Dimensions of Alignment
 
